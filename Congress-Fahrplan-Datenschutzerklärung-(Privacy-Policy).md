@@ -1,7 +1,6 @@
-Congress Fahrplan Datenschutzerklärung (Privacy Policy)
-
 See english version below:
-Deutsch:
+
+# Deutsch:
 
 Datum des Inkrafttretens: 16. Juli 2019
 
@@ -11,15 +10,18 @@ Diese Datenschutzerklärung befasst sich mit folgenden Inhalten:
     Ihre Wahlmöglichkeiten für die Behandlung Ihrer personenbezogenen Daten.
 
 Diese Datenschutzerklärung gilt für die App “Congress Fahrplan” der Delusion Software Joshua Sprey & Benjamin Schilling GbR.
-Kontaktaufnahme
+
+## Kontaktaufnahme
 
 Falls Sie Kontakt aufnehmen wollen nutzen sie folgende EMail Adresse:
 
 support@delusionsoftware.de
-Daten, die wir erheben
+
+## Daten, die wir erheben
 
 Mit dieser App werden keine Daten erhoben.
-English
+
+# English
 
 16. July 2019
 
@@ -28,11 +30,13 @@ This data privacy policy covers the following topics:
     How and for which purpose we use private data
 
 This data privacy policy is valid for the app “Congress Fahrplan” developed and distributed by the Delusion Software Joshua Sprey & Benjamin Schilling GbR.
-Getting in contact
+
+## Getting in contact
 
 To get in contact with us, please use the following E-Mail address:
 
 support@delusionsoftware.de
-Data we collect
+
+## Data we collect
 
 This app does not collect any data.
