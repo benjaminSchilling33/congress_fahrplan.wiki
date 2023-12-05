@@ -9,7 +9,7 @@ Diese Datenschutzerklärung befasst sich mit folgenden Inhalten:
     Wie und wozu wir Ihre personenbezogenen Daten erfassen
     Ihre Wahlmöglichkeiten für die Behandlung Ihrer personenbezogenen Daten.
 
-Diese Datenschutzerklärung gilt für die App “Congress Fahrplan” der Delusion Software Joshua Sprey & Benjamin Schilling GbR.
+Diese Datenschutzerklärung gilt für die App “Congress Fahrplan” von Benjamin Schilling.
 
 ## Kontaktaufnahme
 
@@ -29,7 +29,7 @@ This data privacy policy covers the following topics:
 
     How and for which purpose we use private data
 
-This data privacy policy is valid for the app “Congress Fahrplan” developed and distributed by the Delusion Software Joshua Sprey & Benjamin Schilling GbR.
+This data privacy policy is valid for the app “Congress Fahrplan” developed and distributed by Benjamin Schilling.
 
 ## Getting in contact
 
