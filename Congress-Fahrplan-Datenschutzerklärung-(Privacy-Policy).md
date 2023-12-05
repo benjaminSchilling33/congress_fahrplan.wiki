@@ -15,7 +15,7 @@ Diese Datenschutzerklärung gilt für die App “Congress Fahrplan” der Delusi
 
 Falls Sie Kontakt aufnehmen wollen nutzen sie folgende EMail Adresse:
 
-support@delusionsoftware.de
+benjamin.schilling33@gmail.com
 
 ## Daten, die wir erheben
 
@@ -35,7 +35,7 @@ This data privacy policy is valid for the app “Congress Fahrplan” developed 
 
 To get in contact with us, please use the following E-Mail address:
 
-support@delusionsoftware.de
+benjamin.schilling33@gmail.com
 
 ## Data we collect
 
